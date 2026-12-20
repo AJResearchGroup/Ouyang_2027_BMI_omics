@@ -1,5 +1,6 @@
-## multiomics_mediation_bmi_cvd
-Code for Multi-omics analyses reveal that obesity-related cardiometabolic disease risk is largely mediated through molecular alterations
+# Multi-omics analysis of molecular signatures associated with BMI and cardiometabolic disease risk
+
+Analysis scripts accompanying the manuscript by Ouyang et al.
 
 ### Running in an authorised data environment
 
