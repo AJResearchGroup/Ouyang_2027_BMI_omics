@@ -1,0 +1,14 @@
+# Deny by default; review new files before explicitly allowing them.
+*
+!.gitignore
+!/MR_NMR.R
+!/MR_NMR.sh
+!/README.md
+!/analysis_functions.R
+!/cox_new.R
+!/generate_sh_files.R
+!/loop_mediation_new.R
+!/nmr_elastic_tuning_prep.R
+!/p_elastic_net.Rmd
+!/read_withdrawals.R
+!/sensitive.R
